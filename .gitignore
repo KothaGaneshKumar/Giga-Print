@@ -1,5 +1,6 @@
-.env
-data.json*
 node_modules/
-photos/
+.env
+data.json
 uploads/
+photos/
+data.json*
