@@ -12,7 +12,7 @@ const { print } = require('pdf-to-printer');
 
 const app = express();
 const upload = multer({
-  storage: storage,
+  storage: multer.memoryStorage(),
   limits: { fileSize: 25 * 1024 * 1024 }
 });
 app.use(express.urlencoded({ extended: true }));
@@ -1251,7 +1251,11 @@ app.post('/dashboard/:slug/rates', needLogin, (req, res) => {
 // ---------- Shop owner and shop photos ----------
 // Kept in photos/, not uploads/, so the old file cleanup never deletes them
 fs.mkdirSync('photos', { recursive: true });
-const photoUpload = multer({ dest: 'photos/', limits: { fileSize: 5 * 1024 * 1024 } }).single('ownerPhoto');
+const photoUpload = multer({
+  storage,
+  limits: { fileSize: 5 * 1024 * 1024 }
+}).single('ownerPhoto');
+
 // The first bytes of the file show what it really is
 const imageType = (file) => {
   const h = fs.readFileSync(file).subarray(0, 12).toString('hex');
