@@ -1,6 +1,7 @@
 require('dotenv').config();
 const express = require('express');
 const multer = require('multer');
+const storage = multer.memoryStorage();
 const QRCode = require('qrcode');
 const crypto = require('crypto');
 const fs = require('fs');
@@ -10,7 +11,10 @@ const { nanoid } = require('nanoid');
 const { print } = require('pdf-to-printer');
 
 const app = express();
-const upload = multer({ dest: 'uploads/', limits: { fileSize: 25 * 1024 * 1024 } });
+const upload = multer({
+  storage: storage,
+  limits: { fileSize: 25 * 1024 * 1024 }
+});
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json({ verify: (req, res, buf) => { req.rawBody = buf; } })); // rawBody is used to check Razorpay webhooks
 
