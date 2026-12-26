@@ -1,0 +1,78 @@
+{
+  "locationsCovered": null,
+  "offlineKiosks": 2,
+  "gallery": [
+    {
+      "name": "Sample partner shop",
+      "city": "hyderabad",
+      "type": "partner",
+      "status": "Open",
+      "hours": "9 AM to 9 PM",
+      "image": ""
+    },
+    {
+      "name": "Sample campus hub",
+      "city": "hyderabad",
+      "type": "campus",
+      "status": "Opening soon",
+      "hours": "To be announced",
+      "image": ""
+    },
+    {
+      "name": "Sample offline kiosk",
+      "city": "hyderabad",
+      "type": "kiosk",
+      "status": "Opening soon",
+      "hours": "24 hours",
+      "image": ""
+    },
+  {
+    "name": "Library Kiosk",
+    "city": "Uppal, Hyderabad",
+    "type": "kiosk",
+    "status": "Open",
+    "hours": "9 AM to 9 PM",
+    "image": "/media/kiosk1.jpg"
+  },
+  {
+    "name": "Hostel Kiosk",
+    "city": "Uppal, Hyderabad",
+    "type": "kiosk",
+    "status": "Opening soon",
+    "hours": "24 hours",
+    "image": ""
+  }
+
+    
+  ],
+  "founder": {
+    "name": "KOTHA NIKHIL KUMAR",
+    "email": "gigaprintkiosk@gmail.com",
+    "phone": "9966300584,6305507301",
+    "location": "Amberpet, Hyderabad, Telangana, India"
+  },
+  "socials": {
+    "Instagram": "",
+    "Facebook": "",
+    "LinkedIn": "",
+    "X": ""
+  },
+  "faqs": [
+    [
+      "Upload issues",
+      "Use a PDF, DOCX, JPG or PNG up to 25 MB. If your session expired, scan the QR code again."
+    ],
+    [
+      "Payment and refunds",
+      "Pay online or in cash where the shop allows it. For a refund, contact the shop with your order number."
+    ],
+    [
+      "Becoming a partner shop",
+      "Register, pay the one-time fee, then put your QR code at the door."
+    ],
+    [
+      "Kiosk troubleshooting",
+      "Note the kiosk location and your order number, then contact us."
+    ]
+  ]
+}
